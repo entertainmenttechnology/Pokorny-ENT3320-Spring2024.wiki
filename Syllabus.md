@@ -1,16 +1,18 @@
-# ENT 3320-D131: Technical Production
 
-Emerging Media Technologies (MTEC)
-
-Department of Entertainment Technology
-
-New York City College of Technology
-
-City University of New York
-
-Spring 2024
 
 ## COURSE INFORMATION
+
+> ENT 3320-D131: Technical Production
+
+> Emerging Media Technologies (MTEC)
+
+> Department of Entertainment Technology
+
+> New York City College of Technology
+
+> City University of New York
+
+> Spring 2024
 
 When: 		Tuesdays & Thursdays 2:30PM - 5:00PM
 
