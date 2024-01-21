@@ -46,6 +46,7 @@ We will work collaboratively to develop a sonic interaction device using Arduino
 ## REQUIRED MATERIALS
 
 * Free Software/Accounts: Trello, Slack, GitHub, Arduino IDE & associated libraries
+
 _If using a college-supplied computer:_
 * USB ThumbDrive (Mac OS Extended formatting)
 
