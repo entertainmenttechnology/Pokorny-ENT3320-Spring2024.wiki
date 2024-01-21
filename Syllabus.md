@@ -104,89 +104,160 @@ may constitute plagiarism, please check with your instructor before submitting. 
 plagiarism will be reported to the MTEC Program Director, the Chair of ENT, and City Tech’s
 Academic Integrity Officer.
 
-COURSE ACCOMMODATIONS FOR STUDENTS WITH DISABILITIES
+## COURSE ACCOMMODATIONS FOR STUDENTS WITH DISABILITIES
+
 In order to receive disability-related academic accommodations students must first be registered
 with the [Center for Student Accessibility](http://www.citytech.cuny.edu/accessibility/). Students who have a documented disability or suspect
 they may have a disability are invited to set up an appointment with the Center (phone:
 718–260–5143). If you have already registered with the Center, please provide your professor with
 the course accommodation form and discuss your specific accommodation.
-A NOTE ON CITY TECH'S COUNSELING CENTER
-The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) supports the educational, emotional and career development of
-City Tech students by providing opportunities for skill development, counseling and referrals that
+
+## A NOTE ON CITY TECH'S COUNSELING CENTER
+
+The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) supports the educational, emotional and career development of City Tech students by providing opportunities for skill development, counseling and referrals that
 address obstacles to success. The Center is currently available to students remotely and in
-person. For questions and appointments, contact the Center at [counseling@citytech.cuny.edu](mailto:counseling@citytech.cuny.edu),
-718-260-5030, or visit their [website](https://www.citytech.cuny.edu/counseling/) for more info.
-INCLUSIVITY
-Part I. Name + Pronoun Usage This course consists of individual work and group discussion. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
-Part II. Inclusivity Statement It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Slack at any time about any issues concerning you or with any such ideas.
-COURSE SCHEDULE / CALENDAR
+person. For questions and appointments, contact the Center at[counseling@citytech.cuny.edu](mailto:counseling@citytech.cuny.edu), 718-260-5030, or visit their [website](https://www.citytech.cuny.edu/counseling/) for more info.
+
+## INCLUSIVITY
+
+Part I. Name + Pronoun Usage
+
+ This course consists of individual work and group discussion. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
+
+Part II. Inclusivity Statement 
+
+It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. 
+
+It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Slack at any time about any issues concerning you or with any such ideas.
+
+## COURSE SCHEDULE / CALENDAR
+
 1/25 - SESSION 1 - INTRO
-Intro to course structure and project parameters
+
+* Intro to course structure and project parameters
+
 1/30 - SESSION 2 - SPRINT 1
-Standup Meeting
-Assignment of tasks and teams for Sprint 1
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 1
+
 2/1 - SESSION 3 - SPRINT 1
-Initial submission due for Sprint 1
+
+* Initial submission due for Sprint 1
+
 2/6 - SESSION 4 - SPRINT 1
-Standup Meeting
-Continue working on Sprint 1
+
+* Standup Meeting
+* Continue working on Sprint 1
+
 2/8 - SESSION 5 - SPRINT 1
-End of Sprint 1
-Final submission due for Sprint 1
+
+* End of Sprint 1
+* Final submission due for Sprint 1
+
 2/13 - SESSION 6  - SPRINT 2
-Standup Meeting
-Assignment of tasks and teams for Sprint 2
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 2
+
 2/15 - SESSION 7 - SPRINT 2
-Initial submission due for Sprint 2
+
+* Initial submission due for Sprint 2
+
 2/20 - SESSION 8 - SPRINT 2
-Standup Meeting
+
+* Standup Meeting
+
 2/27 - SESSION 9 - SPRINT 2
-End of Sprint 2
+
+* End of Sprint 2
+
 2/29 - SESSION 10 - SPRINT 3
-Standup Meeting
-Assignment of tasks and teams for Sprint 3
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 3
+
 3/5 - SESSION 11 - SPRINT 3
-Initial submission due for Sprint 3
+
+* Initial submission due for Sprint 3
+
 3/7 - SESSION 12 - SPRINT 3
-Standup Meeting
+
+* Standup Meeting
+
 3/12 - SESSION 13 - SPRINT 3
-End of Sprint 3
+
+* End of Sprint 3
+
 3/14 - SESSION 14 - SPRINT 4
-Standup Meeting
-Assignment of tasks and teams for Sprint 4
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 4
+
 3/19 - SESSION 15 - SPRINT 4
-Initial submission due for Sprint 4
+
+* Initial submission due for Sprint 4
+
 3/21 - SESSION 16 - SPRINT 4
-Standup Meeting
+
+* Standup Meeting
+
 3/26 - SESSION 17 - SPRINT 4
-End of Sprint 4
+
+* End of Sprint 4
+
 3/28 - SESSION 18 - SPRINT 5
-Standup Meeting
-Assignment of tasks and teams for Sprint 5
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 5
+
 4/2 - SESSION 19 - SPRINT 5
-Initial submission due for Sprint 5
+
+* Initial submission due for Sprint 5
+
 4/4 - SESSION 20 - SPRINT 5
-Standup Meeting
+
+* Standup Meeting
+
 4/9 - SESSION 21 - SPRINT 5
-End of Sprint 5
+
+* End of Sprint 5
+
 4/11 - SESSION 22 - SPRINT 6
-Standup Meeting
-Assignment of tasks and teams for Sprint 6
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 6
+
 4/16 - SESSION 23 - SPRINT 6
-Initial submission due for Sprint 6
+
+* Initial submission due for Sprint 6
+
 4/18 - SESSION 24 - SPRINT 6
-Standup Meeting
+
+* Standup Meeting
+
 5/2 - SESSION 25 - SPRINT 6
-End of Sprint 6
+
+* End of Sprint 6
+
 5/7 - SESSION 26 - SPRINT 7
-Standup Meeting
-Assignment of tasks and teams for Sprint 7
+
+* Standup Meeting
+* Assignment of tasks and teams for Sprint 7
+
 5/9 - SESSION 27 - SPRINT 7
-Initial submission due for Sprint 7
+
+* Initial submission due for Sprint 7
+
 5/14 - SESSION 28 - SPRINT 7
-Standup Meeting
+
+* Standup Meeting
+
 5/16 - SESSION 29 - SPRINT 7
-End of Sprint 7
+
+* End of Sprint 7
+
 5/21 - SESSION 30 - DEPLOYMENT
-Final Class Session
-Wrap-Up Discussion
+
+* Final Class Session
+* Wrap-Up Discussion
