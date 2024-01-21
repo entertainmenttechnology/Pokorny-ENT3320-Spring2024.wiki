@@ -3,6 +3,10 @@
 * [MTEC Connect](https://openlab.citytech.cuny.edu/mtecconnect)        
 * [ENT + MTEC Open Lab Hours](https://openlab.citytech.cuny.edu/mtecconnect/calendar/)   
 
+### ARDUINO
+* [Arduino Reference](https://www.arduino.cc/reference/en/)
+* [Arduino Learn](https://docs.arduino.cc/learn/)
+
 ### MOZZI
 * [MOZZI Home](https://sensorium.github.io/Mozzi/)
 * [MOZZI GitHub Repo](https://github.com/sensorium/Mozzi)
