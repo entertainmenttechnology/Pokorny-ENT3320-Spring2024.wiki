@@ -26,7 +26,7 @@ GitHub: 	https://github.com/entertainmenttechnology/Pokorny-ENT3320-Spring2024
 
 Trello:		https://trello.com/b/YyM7f58m/tech-production
 
-## COURSE DESCRIPTION
+## OVERVIEW
 
 This course provides an opportunity for students to apply the skills they’ve acquired in the pursuit of their degree to the design and implementation of an interactive sound object suitable for exhibition.
 We will work collaboratively to develop a sonic interaction device using Arduino microcontrollers leveraging the Mozzie library. Various sensors and related electronic circuitry will be implemented. Hardware design and fabrication techniques will also be explored and utilized.
