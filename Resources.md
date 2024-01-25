@@ -20,5 +20,7 @@ _Check back here regularly for updates_
 ### ADOBE CC ACCESS
 Students with off-campus Adobe CC license access log in here:
 [Adobe CC](https://creativecloud.adobe.com/)
+
 Username (e-mail): CUNYfirstID@login.cuny.edu 
+
 Password: CUNYfirst password
