@@ -12,6 +12,7 @@ _Check back here regularly for updates_
 ### MOZZI
 * [MOZZI Home](https://sensorium.github.io/Mozzi/)
 * [MOZZI GitHub Repo](https://github.com/sensorium/Mozzi)
+* [MOZZI Learn](https://sensorium.github.io/Mozzi/learn/)
 
 ### AUDIO / SYNTHESIS / DSP
 * [Ableton - Learning Synths](https://learningsynths.ableton.com/en/get-started)
